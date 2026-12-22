@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Темп • Тест реакції — основа</title>
+  <style>
+    :root { color-scheme: dark; font-family: system-ui, sans-serif; background:#121b1b; color:#f7faf7 }
+    * { box-sizing:border-box }
+    body { margin:0; padding:clamp(12px,4vw,40px) }
+    main { max-width:720px; margin:0 auto }
+    header { display:flex; align-items:center; gap:16px; flex-wrap:wrap }
+    .brand { border:2px solid #a6edc2; border-radius:12px; padding:10px 14px; letter-spacing:.16em; font-weight:850; color:#a6edc2 }
+    h1 { font-size:clamp(1.5rem,5vw,2.25rem); margin:8px 0 }
+    p { line-height:1.55; color:#c7d7d2 }
+    .panel { margin-top:18px; border:1px solid #40514e; border-radius:18px; padding:clamp(16px,4vw,28px); background:#192523 }
+    #arena { width:100%; min-height:220px; border:2px dashed #708781; border-radius:18px; background:#293a37; color:#f7faf7; font-size:clamp(1.8rem,8vw,3.8rem); font-weight:850; touch-action:manipulation; cursor:pointer }
+    #arena[data-state="wait"] { background:#922b2b; border-color:#f6acac }
+    #arena[data-state="go"] { background:#148449; color:#fff; border-color:#a6edc2 }
+    #arena[data-state="early"] { background:#754b08; border-color:#ffe19a; color:#fff }
+    button { font:inherit }
+    .controls { display:flex; flex-wrap:wrap; gap:10px; margin-top:16px }
+    .action { border:1px solid #a6edc2; background:#a6edc2; color:#11291c; border-radius:12px; min-height:48px; padding:12px 18px; font-weight:700 }
+    .secondary { background:#22332f; color:#a6edc2 }
+    button:focus-visible, textarea:focus-visible { outline:3px solid #ffe19a; outline-offset:4px }
+    button:disabled { opacity:.5; cursor:not-allowed }
+    dl { display:grid; grid-template-columns:repeat(auto-fit,minmax(130px,1fr)); gap:12px; margin:0 }
+    dl div { border:1px solid #40514e; border-radius:12px; padding:12px }
+    dt { font-size:.85rem; color:#c7d7d2 }
+    dd { font-size:1.65rem; font-weight:800; margin:4px 0 0 }
+    ol { padding-left:1.5rem; line-height:1.65 }
+    textarea { display:block; width:100%; margin-top:12px; min-height:70px; background:#101b18; border:1px solid #708781; border-radius:8px; color:#fff; padding:10px; font:inherit }
+    [hidden] { display:none !important }
+  </style>
+</head>
+<body>
+<main>
+  <header><span class="brand">ТЕМП</span><div><h1>Тест реакції</h1><p>Зелений сигнал — твій момент!</p></div></header>
+  <section class="panel" aria-label="Ігрове поле">
+    <button id="arena" type="button" data-state="idle" aria-describedby="feedback">Готовий?</button>
+    <p id="feedback" role="status" aria-live="polite">Стартовий каркас: натискання поки не запускає гру.</p>
+    <div class="controls"><button id="start" class="action" type="button">Почати</button><button id="reset" class="action secondary" type="button" disabled>Зіграти знову</button></div>
+  </section>
+  <section class="panel" aria-label="Результати">
+    <dl><div><dt>Спроба</dt><dd id="attempt">0 / 5</dd></div><div><dt>Останній час</dt><dd id="last">—</dd></div><div><dt>Сума</dt><dd id="sum">—</dd></div><div><dt>Середній</dt><dd id="average">—</dd></div><div><dt>Ранг</dt><dd id="rank">—</dd></div></dl>
+    <h2>Спроби</h2><ol id="attempts"></ol>
+    <div class="controls"><button id="share" type="button" class="action" disabled>Поділитись</button></div>
+    <textarea id="shareText" readonly hidden aria-label="Текст для поширення"></textarea>
+  </section>
+  <p>Це весела гра, а не медичний тест. Результати залежать від пристрою, браузера та умов.</p>
+</main>
+<script>
+  // TODO: наповни каркас ігровою логікою.
+  // 1. Збережи стан, таймер та список спроб.
+  // 2. Додай випадкову паузу і вимір реакції.
+  // 3. Оброби фальстарти, повтори та підсумок.
+  // 4. Додай керування і поширення.
+  // Вимоги й перевірки — README.md. Тут немає готового алгоритму.
+</script>
+</body>
+</html>

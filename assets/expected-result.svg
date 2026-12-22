@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<title>Макет завершеного раунду тесту реакції; числа умовні</title>
+<rect width="1600" height="900" fill="#111b1a"/>
+<rect x="64" y="48" width="1472" height="804" rx="40" fill="#192523" stroke="#52645e" stroke-width="2"/>
+<g font-family="Arial, sans-serif">
+<text x="112" y="130" fill="#a6edc2" font-size="34" font-weight="700" letter-spacing="5">ТЕМП</text>
+<text x="112" y="190" fill="#f7faf7" font-size="43" font-weight="700">Тест реакції · підсумок</text>
+<text x="112" y="236" fill="#c7d7d2" font-size="24">НАВЧАЛЬНИЙ МАКЕТ · УМОВНІ ЧИСЛА</text>
+<rect x="112" y="280" width="660" height="420" rx="32" fill="#21452f" stroke="#a6edc2" stroke-width="3"/>
+<text x="442" y="350" text-anchor="middle" fill="#d9f8e7" font-size="28">Твій середній час</text>
+<text x="442" y="488" text-anchor="middle" fill="#ffffff" font-size="116" font-weight="800">260 мс</text>
+<text x="442" y="564" text-anchor="middle" fill="#a6edc2" font-size="47" font-weight="700">ЛЮДИНА</text>
+<text x="442" y="623" text-anchor="middle" fill="#d9f8e7" font-size="28">5/5 спроб · сума 1300 мс</text>
+<rect x="822" y="280" width="666" height="420" rx="32" fill="#121b1b"/>
+<text x="860" y="342" fill="#ffffff" font-size="34" font-weight="700">Спроби</text>
+<text x="860" y="405" fill="#c7d7d2" font-size="27">1</text><rect x="910" y="382" width="162" height="27" rx="9" fill="#6bb98b"/><text x="1435" y="405" text-anchor="end" fill="#f7faf7" font-size="27">180 мс</text><text x="860" y="456" fill="#c7d7d2" font-size="27">2</text><rect x="910" y="433" width="198" height="27" rx="9" fill="#6bb98b"/><text x="1435" y="456" text-anchor="end" fill="#f7faf7" font-size="27">220 мс</text><text x="860" y="507" fill="#c7d7d2" font-size="27">3</text><rect x="910" y="484" width="216" height="27" rx="9" fill="#6bb98b"/><text x="1435" y="507" text-anchor="end" fill="#f7faf7" font-size="27">240 мс</text><text x="860" y="558" fill="#c7d7d2" font-size="27">4</text><rect x="910" y="535" width="252" height="27" rx="9" fill="#6bb98b"/><text x="1435" y="558" text-anchor="end" fill="#f7faf7" font-size="27">280 мс</text><text x="860" y="609" fill="#c7d7d2" font-size="27">5</text><rect x="910" y="586" width="342" height="27" rx="9" fill="#6bb98b"/><text x="1435" y="609" text-anchor="end" fill="#f7faf7" font-size="27">380 мс</text>
+<rect x="112" y="740" width="410" height="64" rx="16" fill="#a6edc2"/>
+<text x="317" y="782" text-anchor="middle" fill="#11291c" font-size="30" font-weight="700">Поділитись</text>
+<rect x="544" y="740" width="410" height="64" rx="16" fill="#263c33" stroke="#a6edc2"/>
+<text x="749" y="782" text-anchor="middle" fill="#a6edc2" font-size="30" font-weight="700">Зіграти знову</text>
+<text x="1480" y="780" text-anchor="end" fill="#c7d7d2" font-size="22">Не справжній результат</text></g>
+</svg>
